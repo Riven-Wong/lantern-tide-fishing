@@ -1,0 +1,54 @@
+/* Lantern Tide — page shell. The game itself is one canvas, drawn in src/render.js. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #10182b radial-gradient(120% 90% at 50% 0%, #24345c 0%, #10182b 62%);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #f4ead8;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+}
+
+#game {
+  width: min(1280px, 100%);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 210, 150, 0.18);
+  background: #1c2c44;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+@media (max-width: 640px) {
+  #stage { padding: 6px; }
+  #game { border-radius: 8px; }
+  #fallback { font-size: 12px; }
+}
+
+/* Screenshot mode (?shot=…): canvas fills the 1280×720 frame exactly. */
+body.shot #stage { padding: 0; min-height: 0; }
+body.shot #game { width: 1280px; border-radius: 0; box-shadow: none; }
+body.shot #fallback { display: none; }
+
+#fallback {
+  max-width: 900px;
+  margin: 0;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(244, 234, 216, 0.55);
+}
