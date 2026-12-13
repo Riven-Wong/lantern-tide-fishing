@@ -1,0 +1,28 @@
+{
+    "height": 720,
+    "screenshots": [
+        {
+            "caption": "Dawn cast: line out to the bobber, fish shadow closing in, HUD showing catch count and basket value",
+            "file": "screenshots/1-dawn.jpg",
+            "query": "?shot=dawn&seed=20261213"
+        },
+        {
+            "caption": "Hooked: sea bass leaping on the taut line end, tension meter and distance bar mid-fight",
+            "file": "screenshots/2-hook.jpg",
+            "query": "?shot=hook&seed=20261213"
+        },
+        {
+            "caption": "Catch logbook over the pier: species, rarity, weights, values and the day's catch value",
+            "file": "screenshots/3-log.jpg",
+            "query": "?shot=log&seed=20261213"
+        },
+        {
+            "caption": "Dusk settlement under the lantern: earnings, best catch, grade seal, glowing fish still on the line",
+            "file": "screenshots/4-dusk.jpg",
+            "query": "?shot=dusk&seed=20261213"
+        }
+    ],
+    "slug": "best-fishing-game-20261213-1200",
+    "title": "Lantern Tide \u2014 cast at dawn, fight the line, sell the day's catch by dusk",
+    "width": 1280
+}
